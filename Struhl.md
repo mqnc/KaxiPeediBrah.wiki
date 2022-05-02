@@ -1,0 +1,1 @@
+ Ein Streifen Stuhl, der am After gezeichnet wurde
