@@ -4,4 +4,4 @@ Brainstorming auf der Toilette, da dort das den Geiste anregende Xi besonders gu
 
 ## Struhl
 
-Ein Streifen Stuhl, der am After gezeichnet wurde
+Ein Streifen Stuhl, der am After gezeichnet wurde.
