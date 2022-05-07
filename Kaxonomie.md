@@ -9,3 +9,8 @@ Kofferwort aus flanieren und flatulieren (auch Salami-Puplikation); einen Furz g
 ## Struhl
 
 Ein Streifen Stuhl, der am After gezeichnet wurde.
+
+## Ice-pillar Kaxi oder Eissäulenkaxi
+...
+
+
