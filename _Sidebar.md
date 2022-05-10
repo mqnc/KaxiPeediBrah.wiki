@@ -1,3 +1,5 @@
+## Inhalt:
+
 <details>
 <summary>Brahman</summary>
 [[Brahman]]
