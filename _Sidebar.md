@@ -7,7 +7,9 @@
 
 <details>
 <summary>Kaxonomie</summary>
-[[Brownstormen]]
+[[Brownstorming]]
+
 [[Flanulieren]]
+
 [[Ice Pillar Kaxi]]
 </details>
