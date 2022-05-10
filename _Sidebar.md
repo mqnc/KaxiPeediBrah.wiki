@@ -1,4 +1,4 @@
-## Inhalt:
+# Inhalt:
 
 <details>
 <summary>Brahman</summary>
