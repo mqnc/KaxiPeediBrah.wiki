@@ -7,5 +7,7 @@
 
 <details>
 <summary>Kaxonomie</summary>
+[[Brownstormen]]
+[[Flanulieren]]
 [[Ice Pillar Kaxi]]
 </details>
