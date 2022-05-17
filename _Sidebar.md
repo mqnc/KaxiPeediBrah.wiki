@@ -2,9 +2,7 @@
 
 <details>
 <summary>Brahman</summary>
-[[Brahman]]
-</details>
-<summary>Thermodinieren</summary>
+[[Brahman]]<br>
 [[Thermodinieren]]
 </details>
 
