@@ -1,0 +1,1 @@
+Sich genussvoll den geistigen Ergüssen und verworrenen Gedankenexperimenten der Thermodynamik widmen. Ein Kofferwort aus Thermodynamik und Dinieren, welches das gelegentlich problematische aber durchaus befriedigende Verspeisen von Thermodynamik-(Theorie) repräsentiert.
